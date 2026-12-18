@@ -1,5 +1,8 @@
 # David Martins Neovim Config
 
+> [!NOTE]
+> I no longer use Neovim — I've switched to Vim. My current config lives in my [dotfiles](https://github.com/DaveMcMartin/dotfiles).
+
 My neovim config.
 
 ## Installation
